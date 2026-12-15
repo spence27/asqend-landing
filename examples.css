@@ -146,3 +146,7 @@
   .w-close h2{font-size:30px}
 }
 @media(prefers-reduced-motion:reduce){.ex-tile{transition:none}}
+@media(max-width:359px){
+  .site-header{gap:8px}
+  .site-header .button-sm{padding-inline:10px;gap:8px;white-space:nowrap;font-size:14px}
+}
