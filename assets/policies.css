@@ -1,0 +1,75 @@
+body {
+  color: var(--body-ink);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+header, footer {
+  width: min(100% - 2 * var(--gutter), var(--measure));
+  margin: auto;
+}
+header { border-bottom: 1px solid var(--ink); }
+header nav, .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav { min-height: clamp(58px,4.8vw,70px); }
+.logo {
+  gap: .4em;
+  color: var(--ink);
+  font: 740 clamp(1.1875rem,1.65vw,1.5rem)/1 var(--display);
+  letter-spacing: -.04em;
+  text-decoration: none;
+}
+.logo img { width: 1.18em; height: auto; }
+header a, footer a { display: inline-flex; min-height: 44px; align-items: center; }
+.nav-back, footer { font: 550 clamp(.8rem,1.1vw,.92rem)/1.4 var(--text); }
+a { text-decoration-color: var(--red); text-underline-offset: .22em; }
+a:hover { color: var(--link-red); }
+body > .container {
+  width: min(100% - 2 * var(--gutter), 780px);
+  margin: 0 auto;
+  padding: clamp(32px,5vw,74px) 0;
+}
+.legal-title, h2, h3 {
+  color: var(--ink);
+  font: 700 clamp(1.48rem,2.5vw,2rem)/1.13 var(--display);
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+.legal-title {
+  font-size: clamp(2.6rem,6.8vw,5rem);
+  letter-spacing: -.045em;
+  margin-bottom: 18px;
+}
+h2 { border-top: 1px solid var(--line); padding-top: 23px; margin: 35px 0 15px; }
+h3 { margin: 25px 0 12px; font-size: 1.35rem; }
+p, ol, ul, table { margin: 0 0 1em; }
+ol, ul { padding-inline-start: 1.35em; }
+li { margin: .4em 0; }
+strong { font-weight: 660; }
+.legal-updated { font-size: .94rem; color: var(--soft); }
+.important, .warning {
+  border-left: 3px solid var(--red);
+  background: var(--surface);
+  padding: 17px 22px;
+  margin-bottom: 18px;
+}
+.important :last-child, .warning :last-child { margin-bottom: 0; }
+.legal-scope-note {
+  border-color: var(--line) !important;
+  background: var(--surface) !important;
+  border-radius: 0 !important;
+}
+.policy-history { margin-top: 30px; border-block: 1px solid var(--ink); }
+summary { cursor: pointer; padding: 16px 0; font-weight: 620; }
+table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 10px 12px; }
+th:first-child, td:first-child { width: 30%; padding-left: 0; }
+footer { padding: 20px 0; border-top: 1px solid var(--ink); color: var(--muted); }
+.footer-content a { color: var(--ink); margin-inline: 6px; }
+@media (max-width: 520px) {
+  .important, .warning {padding: 13px 15px}
+  table {font-size: .875rem}
+  th, td {padding-inline: 5px}
+}

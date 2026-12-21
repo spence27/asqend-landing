@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://asqend.com/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://asqend.com/work/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://asqend.com/work/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://asqend.com/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://asqend.com/website-terms.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://asqend.com/work/sales/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://asqend.com/work/agency/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://asqend.com/work/customer-success/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://asqend.com/work/finance-ops/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://asqend.com/work/reporting/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://asqend.com/work/company-wide-ai/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
