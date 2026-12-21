@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asqend | I read P&amp;Ls and write code.</title>
-<meta name="description" content="I work with founders and business owners who want to use AI to double revenue without doubling payroll. I’ll tell you what I’d build, what I’d skip and why.">
+<meta name="description" content="I help owners and CEOs decide where AI can make them money and what to skip. Then I usually build the first version myself.">
 <meta name="author" content="Spencer Dusebout">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#FAF9F6">
@@ -19,8 +19,8 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://asqend.com/">
 <meta property="og:title" content="Asqend | I read P&amp;Ls and write code.">
-<meta property="og:description" content="I work with founders and business owners who want to use AI to double revenue without doubling payroll. I’ll tell you what I’d build, what I’d skip and why.">
-<meta property="og:image" content="https://asqend.com/assets/og-founder-ai.png">
+<meta property="og:description" content="I help owners and CEOs decide where AI can make them money and what to skip. Then I usually build the first version myself.">
+<meta property="og:image" content="https://asqend.com/assets/og-owner-ai.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,8 +29,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@sdusebout">
 <meta name="twitter:title" content="Asqend | I read P&amp;Ls and write code.">
-<meta name="twitter:description" content="I work with founders and business owners who want to use AI to double revenue without doubling payroll. I’ll tell you what I’d build, what I’d skip and why.">
-<meta name="twitter:image" content="https://asqend.com/assets/og-founder-ai.png">
+<meta name="twitter:description" content="I help owners and CEOs decide where AI can make them money and what to skip. Then I usually build the first version myself.">
+<meta name="twitter:image" content="https://asqend.com/assets/og-owner-ai.png">
 <meta name="twitter:image:alt" content="Spencer Dusebout, founder of Asqend. I read P&amp;Ls and write code.">
 
 <script type="application/ld+json">
@@ -50,13 +50,13 @@
       "@id": "https://asqend.com/#page",
       "url": "https://asqend.com/",
       "name": "Asqend | I read P&Ls and write code.",
-      "description": "I work with founders and business owners who want to use AI to double revenue without doubling payroll. I’ll tell you what I’d build, what I’d skip and why.",
+      "description": "I help owners and CEOs decide where AI can make them money and what to skip. Then I usually build the first version myself.",
       "isPartOf": { "@id": "https://asqend.com/#website" },
       "author": { "@id": "https://asqend.com/#spencer" },
       "mainEntity": { "@id": "https://asqend.com/#service" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://asqend.com/assets/og-founder-ai.png",
+        "url": "https://asqend.com/assets/og-owner-ai.png",
         "width": 1200,
         "height": 630
       },
@@ -70,7 +70,7 @@
       "url": "https://asqend.com/",
       "email": "spencer@asqend.com",
       "logo": "https://asqend.com/assets/founder-mark.svg",
-      "image": "https://asqend.com/assets/og-founder-ai.png",
+      "image": "https://asqend.com/assets/og-owner-ai.png",
       "founder": { "@id": "https://asqend.com/#spencer" }
     },
     {
@@ -1607,6 +1607,32 @@ h1{font-size:9.94cqi}
 .hero .lead+.lead{max-width:36.2em;text-wrap:balance}
 @media(min-width:1001px){.hero h1+.lead+.lead{max-width:40.5em}}
 @media(max-width:739px){.hero h1+.lead{font-size:clamp(1.1rem,3.3vw,1.3rem);line-height:1.35;text-wrap:pretty}}
+.hero{grid-template-rows:auto auto;row-gap:0}
+.hero-copy{grid-area:1/1;align-self:end}
+.hero .person{grid-area:1/2/3/3}
+.hero .actions{grid-area:2/1;align-self:start}
+.hero #headline{font-size:min(11.65cqi,6.233rem);line-height:1.015}
+.hero .lead,.hero h1+.lead,.hero .lead+.lead,.hero h1+.lead+.lead{font-size:clamp(1rem,1.47vw,1.35rem);line-height:1.42;letter-spacing:-.016em;max-width:35em;text-wrap:pretty}
+.hero h1+.lead{font-size:clamp(1.08rem,1.66vw,1.5rem);line-height:1.36;max-width:33.7em}
+.hero .lead strong{font-weight:650}
+.hero .person figcaption{font-size:clamp(.875rem,1.04vw,.952rem);line-height:1.4}
+.proof{border-top:2px solid var(--ink);padding-block:clamp(22px,2.6vw,38px);display:grid;grid-template-columns:1fr 1.24fr;gap:clamp(34px,5.2vw,80px);align-items:center}
+.proof h2{font:710 clamp(1.7rem,2.58vw,2.28rem)/1.085 var(--display);font-variation-settings:"opsz" 42;letter-spacing:-.035em;text-wrap:balance}
+.proof h2 em{font-style:normal;color:var(--red);white-space:nowrap}
+.proof p{font:435 clamp(1rem,1.28vw,1.17rem)/1.47 var(--text);letter-spacing:-.013em;text-wrap:pretty;max-width:63ch;color:var(--body-ink)}
+.use-cases{border-top:1px solid var(--ink)}
+.dossiers{margin-top:clamp(22px,2.55vw,36px)}
+.type::before{flex-shrink:0}
+.story>p{margin-bottom:0}
+.dossier h2{font-size:clamp(1.5rem,5.9cqi,2.3rem);line-height:1.07}
+@media(min-width:1001px) and (max-height:820px){.hero{padding-block:23px}.hero h1+.lead{font-size:clamp(1.1rem,1.62vw,1.4rem)}.hero .lead+.lead{font-size:clamp(1rem,1.385vw,1.2rem)}.proof{padding-block:23px}}
+@media(min-width:740px) and (max-width:920px){.proof{gap:26px;grid-template-columns:1fr 1.16fr}.hero .actions{column-gap:17px}}
+@media(max-width:739px){.hero{grid-template-rows:repeat(3,auto);row-gap:17px}.hero .person,.hero .actions{grid-area:auto;margin:0;justify-self:start}.hero .person{width:100%}.hero h1+.lead{margin-top:16px;font-size:clamp(1.09rem,3vw,1.23rem)}.hero .lead+.lead{font-size:1rem;line-height:1.42}.hero .person figcaption{max-width:42ch;font-size:.87rem;line-height:1.37}.proof{grid-template-columns:1fr;gap:13px}.proof h2{font-size:clamp(1.7rem,6.72vw,2.12rem)}.dossier h2{font-size:clamp(1.62rem,7.1vw,2.1rem)}}
+@media(max-width:430px){.hero{row-gap:16px}.hero .person{gap:13px;grid-template-columns:109px minmax(0,1fr)}.hero .person .cutout-card{width:109px;height:109px}.hero .person figcaption{font-size:.837rem}.hero .person strong{font-size:1.08rem;margin-bottom:4px}}
+@media(max-width:365px){.hero .person{grid-template-columns:86px minmax(0,1fr);gap:12px}.hero .person .cutout-card{width:86px;height:86px}.hero .person figcaption{font-size:.81rem}.hero .actions{column-gap:12px}.hero .actions .email-button{padding-inline:12px}.hero .lead+.lead{font-size: .97rem}.hero h1+.lead{font-size:1.04rem}.hero{row-gap:13px}}
+
+.hero .hero-copy .lead+.lead{text-wrap:balance;max-width:32em}
+@media(min-width:1100px){.hero h1+.lead{text-wrap:balance}.hero h1+.lead strong{display:block}}
 </style>
 </head>
 
@@ -1621,8 +1647,8 @@ h1{font-size:9.94cqi}
     <span>Asqend</span>
   </a>
   <nav class="navigation" aria-label="Main navigation">
-    <a href="#use-cases">Examples</a>
-    <a href="#who">Who I work with</a>
+    <a href="#proof">Examples</a>
+    <a href="#work">How I work</a>
     <a href="#faq">FAQ</a>
     <a class="nav-email" href="mailto:spencer@asqend.com">spencer@asqend.com</a>
   </nav>
@@ -1632,23 +1658,8 @@ h1{font-size:9.94cqi}
   <section class="hero wrap" aria-labelledby="headline">
     <div class="hero-copy">
       <h1 id="headline">I read P&amp;Ls <em>and write code.</em></h1>
-      <p class="lead">I work with founders and business owners who want to use AI to <strong>double revenue without doubling payroll.</strong></p>
-      <p class="lead">Some founders have absolutely no idea where to start. Others are already spending a small fortune on AI and want a second opinion on whether they’re building the right things.</p>
-      <p class="lead">We’ll go through your P&amp;L together. I’ll tell you what I’d build, what I’d skip and why. <strong>Most of the time, I build the first version myself.</strong></p>
-      <div class="actions">
-        <a class="email-button" href="mailto:spencer@asqend.com">
-          <span>Email Spencer</span>
-          <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true" focusable="false">
-            <path d="M3 17 17 3M4 3H17V16" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </a>
-
-        <a class="examples-link" href="#use-cases">
-          <span class="label">See examples</span>
-          <span class="down" aria-hidden="true">↓</span>
-        </a>
-
-      </div>
+      <p class="lead">I help owners and CEOs decide where AI can make them money and what to skip. <strong>Then I usually build the first version myself.</strong></p>
+      <p class="lead">You can show up without a plan. Or bring one you’d like a second opinion on.</p>
     </div>
 
     <figure class="person">
@@ -1658,65 +1669,57 @@ h1{font-size:9.94cqi}
         </picture>
       </div>
       <figcaption>
-        <strong>Spencer Dusebout</strong>
-        I built and sold software before founding Aidium, where we raised a $19M Series A. Today I’m a Chief Product Officer leading product, engineering and design.
+        <strong id="who">Spencer Dusebout</strong>
+        I founded SparkTalk (acquired in 2021) and Aidium, where we raised a $19M Series A. Today I’m a Chief Product Officer leading product, engineering and design.
       </figcaption>
     </figure>
+    <div class="actions">
+        <a class="email-button" href="mailto:spencer@asqend.com">
+          <span>Email Spencer</span>
+          <svg class="arrow" viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 17 17 3M4 3H17V16" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </a>
+
+        <a class="examples-link" href="#proof">
+          <span class="label">See examples</span>
+          <span class="down" aria-hidden="true">↓</span>
+        </a>
+
+      </div>
   </section>
 
-  <section class="use-cases wrap" id="use-cases" aria-label="Examples for service and software companies">
+  <section id="proof" class="wrap proof" aria-labelledby="proof-title">
+    <h2 id="proof-title">The average rep went from <em>about 2</em> outbound meetings a week to <em>8–10.</em></h2>
+    <p>At a software company, the best part of the sales pitch was a report on the prospect’s own business. It took hours to put together. I helped build software so reps could lead with it in the first email.</p>
+  </section>
+
+  <section class="wrap use-cases" id="use-cases" aria-label="Examples for service and software companies">
     <div class="dossiers" id="examples">
       <article class="dossier" aria-labelledby="service-head">
-        <header class="dossier-head">
+         <header class="dossier-head">
           <div class="type">If you run a service business</div>
-          <h2 id="service-head"><span class="question">What else could you sell every month?</span></h2>
-        </header>
-        <div class="story">
-          <p>An agency I worked with researched prospects by hand. I helped build software that spots a reason to call and gives the rep an opening line.</p>
-          <p><strong>That gave them a new monthly service to offer existing clients.</strong></p>
-          <details class="sample">
-            <summary><span>What would the next client cost you?</span><span class="indicator" aria-hidden="true"></span></summary>
-            <div class="comparison">
-              <p>I’d try it with one client and track how much time your team still spends checking the research and editing the outreach. After you pay for that time and the software, how much of the monthly fee do you keep?</p>
-            </div>
-          </details>
-        </div>
-      </article>
+          <h2 id="service-head"><span class="question">What would you do for every client if it didn’t take all day?</span></h2>
+         </header>
+         <div class="story">
+          <p>Say you spend a day each month researching competitors for your biggest client. I’d automate the research and have your team check the report. <strong>Who else would pay you for it every month?</strong></p>
+         </div>
+       </article>
       <article class="dossier" aria-labelledby="product-head">
-        <header class="dossier-head">
+         <header class="dossier-head">
           <div class="type">If you run a software company</div>
           <h2 id="product-head"><span class="question">Would customers still pay you if they never opened your app?</span></h2>
-        </header>
-        <div class="story">
-          <p>Say a customer asks their AI assistant for 30 client reports every Friday. I’d work with your team to deliver one through the assistant using your data.</p>
-          <p><strong>Then I’d ask what they’d pay for all 30.</strong></p>
-          <details class="sample">
-            <summary><span>What do customers do after they hit Export?</span><span class="indicator" aria-hidden="true"></span></summary>
-            <div class="comparison">
-              <p>I’d ask to see the last report they sent a client. What did they have to add after they exported your data? That’s the part I’d try to do for them.</p>
-            </div>
-          </details>
-        </div>
-      </article>
+         </header>
+         <div class="story">
+          <p>Say a customer asks their AI assistant why sales fell last month. <strong>What does your product know that their assistant doesn’t?</strong> I’d work with your engineers to get that answer in front of the customer.</p>
+         </div>
+       </article>
     </div>
   </section>
 
-  <section class="work wrap" id="who" aria-labelledby="who-title">
-    <h2 id="who-title">Who I work with</h2>
-    <div class="work-copy">
-      <p>I’m probably not the right person to convince you that AI is going to change your industry.</p>
-      <p>If you already believe that, I’d love to hear what you’re trying to do this year and where you’re getting stuck.</p>
-      <p><strong>What matters to me is that you’re willing to get into the weeds with me and actually change how you do things.</strong></p>
-    </div>
-  </section>
-
-  <section class="work wrap" id="work" aria-labelledby="work-title">
+  <section class="wrap work" id="work" aria-labelledby="work-title">
     <h2 id="work-title"><span id="offer">How I work with you</span></h2>
-    <div class="work-copy">
-      <p>Once we’ve been through the numbers, I like to spend time with the people doing the work. I’m particularly interested in what keeps landing back on your desk that you thought you’d handed off years ago.</p>
-      <p>For a well-defined problem, I aim to get a working prototype in front of your team <strong>in the first week.</strong> I can take it all the way through launch and keep improving it as people use it.</p>
-      <p>If your team is already building the product, I can help you decide where to take it next and prototype ideas alongside your engineers. Your team decides what ships.</p>
-    </div>
+    <div class="work-copy"><p>We’ll go through your numbers and spend time with the people doing the work. I’ll tell you what I’d do if it were my company and why.</p><p>Sometimes that’s all you need. If we decide to build, I can do it myself or work alongside your team. For a well-defined problem, I aim to have something you can try <strong>in the first week.</strong></p></div>
   </section>
 
   <section class="faq wrap" id="faq" aria-labelledby="faq-title">
@@ -1752,7 +1755,7 @@ h1{font-size:9.94cqi}
 
   <section class="contact wrap" id="contact" aria-label="Email Spencer">
     <div class="invitation-row">
-      <p class="invitation">Tell me what you sell and where you’re stuck. You don’t need to have an AI project in mind. <strong>I’ll reply personally and tell you where I’d start.</strong></p>
+      <p class="invitation">Tell me what you sell and where you’re stuck. A couple of sentences is plenty. <strong>I’ll write back myself.</strong></p>
 
       <button class="copy-email" type="button" hidden>
         <svg class="copy-icon" viewBox="0 0 18 20" width="18" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
