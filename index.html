@@ -1391,6 +1391,10 @@ h1{font-size:9.94cqi}
 .proof h2 em{font-style:normal;color:var(--red);white-space:nowrap}
 .proof p{font:435 clamp(1rem,1.28vw,1.17rem)/1.47 var(--text);letter-spacing:-.013em;text-wrap:pretty;max-width:63ch;color:var(--body-ink)}
 .use-cases{border-top:1px solid var(--ink)}
+.clients-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 24px;padding-top:clamp(24px,2.4vw,36px)}
+.clients-heading h2{font:710 clamp(1.78rem,2.85vw,2.5rem)/1.06 var(--display);letter-spacing:-.032em}
+.dossier h3.type{margin:0 0 12px;color:var(--ink);font:680 clamp(1.35rem,1.95vw,1.75rem)/1.15 var(--display);letter-spacing:-.025em}
+@media(max-width:739px){.use-cases .dossiers{margin-top:16px}}
 .dossiers{margin-top:clamp(22px,2.55vw,36px)}
 .type::before{flex-shrink:0}
 .story>p{margin-bottom:0}
@@ -1484,7 +1488,7 @@ h1{font-size:9.94cqi}
         </a>
 
         <a class="examples-link" href="/work/">
-          <span class="label">See case studies</span>
+          <span class="label">See my case studies</span>
           <span class="down" aria-hidden="true">↗</span>
         </a>
 
@@ -1496,28 +1500,28 @@ h1{font-size:9.94cqi}
     <p>At one software company, the best part of the demo was a report on the prospect’s own business. It took hours to put together, so the reps saved it for the biggest deals. I helped build software that let them put that report in the first email. <a class="read-story" href="/work/sales/">Read the case study <span aria-hidden="true">↗</span></a></p>
   </section>
 
-  <section class="wrap use-cases" id="use-cases" aria-label="Examples for service and software companies">
+  <section class="wrap use-cases" id="use-cases" aria-labelledby="clients-title">
+    <header class="clients-heading">
+      <h2 id="clients-title">Who do I work with?</h2>
+      <a class="read-story" href="/work/">See my case studies <span aria-hidden="true">↗</span></a>
+    </header>
     <div class="dossiers" id="examples">
       <article class="dossier" aria-labelledby="service-head">
-         <header class="dossier-head">
-          <div class="type">If you run a service business</div>
-          <h2 id="service-head"><span class="question">What would you do for every client if it didn’t take all day?</span></h2>
-         </header>
-         <div class="story">
-          <p>Say you spend a day each month researching competitors for your biggest client. I’d automate the research and have your team check the report. <strong>Who else would pay you for it every month?</strong></p>
-          <a class="read-story" href="/work/agency/">How an agency checks every campaign <span aria-hidden="true">↗</span></a>
-         </div>
-       </article>
+        <h3 class="type" id="service-head">Marketing agencies</h3>
+        <div class="story">
+          <p>I help agencies build AI into the products they sell and automate the work they’re doing over and over for every client.</p>
+          <p>At one agency we set up checks on every campaign. If the cost per lead gets too high, the person running it gets a heads-up and a recommendation on what to try <strong>before the client calls.</strong></p>
+          <a class="read-story" href="/work/agency/">How the agency checks every campaign <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
       <article class="dossier" aria-labelledby="product-head">
-         <header class="dossier-head">
-          <div class="type">If you run a software company</div>
-          <h2 id="product-head"><span class="question">Would customers still pay you if they never opened your app?</span></h2>
-         </header>
-         <div class="story">
-          <p>Say a customer asks their AI assistant why sales fell last month. <strong>What does your product know that their assistant doesn’t?</strong> I’d work with your engineers to get that answer in front of the customer.</p>
-          <a class="read-story" href="/work/customer-success/">What logins missed about 16 customers <span aria-hidden="true">↗</span></a>
-         </div>
-       </article>
+        <h3 class="type" id="product-head">SaaS companies</h3>
+        <div class="story">
+          <p>I advise founders on their product roadmap. Which AI features would your customers actually pay for? What would you put on hold to build them?</p>
+          <p>I also build AI tools for internal teams. At one software company, <strong>about 100 people use AI in Slack every week.</strong> The head of customer success can ask about a customer’s usage and billing right there.</p>
+          <a class="read-story" href="/work/company-wide-ai/">How we put AI in Slack <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
