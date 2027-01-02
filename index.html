@@ -345,7 +345,7 @@ h1 em {
 
 .dossiers {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: auto 1fr;
 }
 
@@ -357,13 +357,39 @@ h1 em {
   min-width: 0;
 }
 
-.dossier:first-child {
-  padding-right: var(--column-pad);
-  border-right: 1px solid var(--line);
+@media (min-width: 1000px) {
+  .dossiers {
+    column-gap: clamp(32px, 4vw, 60px);
+  }
+
+  .dossier h3.type {
+    align-self: start;
+    text-wrap: balance;
+  }
+
+  .dossier + .dossier {
+    position: relative;
+  }
+
+  .dossier + .dossier::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: clamp(-30px, -2vw, -16px);
+    border-left: 1px solid var(--line);
+  }
 }
 
-.dossier:last-child {
-  padding-left: var(--column-pad);
+@media (max-width: 999px) {
+  .dossiers, .dossier {
+    display: block;
+  }
+
+  .dossier + .dossier {
+    border-top: 1px solid var(--line);
+    margin-top: 22px;
+    padding-top: 25px;
+  }
 }
 
 .dossier-head {
@@ -867,24 +893,6 @@ details[open] .indicator::before {
     font-size: .8125rem;
   }
 
-  .dossiers {
-    display: block;
-  }
-
-  .dossier {
-    display: block;
-  }
-
-  .dossier:first-child {
-    padding-right: 0;
-    border-right: 0;
-  }
-
-  .dossier:last-child {
-    margin-top: 34px;
-    padding-left: 0;
-  }
-
   .dossier h2 {
     font-size: clamp(1.625rem, 6.3vw, 2.25rem);
     font-size: clamp(1.625rem, 7.3cqi, 2.25rem);
@@ -1273,7 +1281,6 @@ h1{font-size:min(9.1cqi,4.7rem)}
 .lead{max-width:38em}
 .actions{justify-content:flex-start;gap:23px}
 .dossier-head{padding-bottom:12px}
-.dossier:last-child{border-top:1px solid var(--ink);margin-top:25px;padding-top:25px}
 #more{display:block}
 #more .examples+ .examples{border-top:0}
 #more summary{padding-block:14px;font-size:1.075rem}
@@ -1393,7 +1400,7 @@ h1{font-size:9.94cqi}
 .use-cases{border-top:1px solid var(--ink)}
 .clients-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 24px;padding-top:clamp(24px,2.4vw,36px)}
 .clients-heading h2{font:710 clamp(1.78rem,2.85vw,2.5rem)/1.06 var(--display);letter-spacing:-.032em}
-.dossier h3.type{margin:0 0 12px;color:var(--ink);font:680 clamp(1.35rem,1.95vw,1.75rem)/1.15 var(--display);letter-spacing:-.025em}
+.dossier h3.type{margin:0 0 12px;color:var(--ink);font:680 clamp(1.35rem,1.7vw,1.55rem)/1.15 var(--display);letter-spacing:-.025em}
 @media(max-width:739px){.use-cases .dossiers{margin-top:16px}}
 .dossiers{margin-top:clamp(22px,2.55vw,36px)}
 .type::before{flex-shrink:0}
@@ -1423,7 +1430,7 @@ h1{font-size:9.94cqi}
 .read-story:hover {color: var(--link-red)}
 .read-story span {color:var(--link-red);text-decoration:none}
 .proof .read-story {display:flex;width:fit-content}
-.story .read-story {margin-top:auto;align-self:start}
+.story .read-story {margin-top:auto;align-self:start;text-wrap:pretty}
 .story>p:last-of-type {margin-bottom:9px}
 </style>
 <style>
@@ -1520,6 +1527,14 @@ h1{font-size:9.94cqi}
           <p>I advise founders on their product roadmap. Which AI features would your customers actually pay for? What would you put on hold to build them?</p>
           <p>I also build AI tools for internal teams. At one software company, <strong>about 100 people use AI in Slack every week.</strong> The head of customer success can ask about a customer’s usage and billing right there.</p>
           <a class="read-story" href="/work/company-wide-ai/">How we put AI in Slack <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="dossier" aria-labelledby="traditional-head">
+        <h3 class="type" id="traditional-head">Traditional service businesses</h3>
+        <div class="story">
+          <p>We’re building AI into sales and operations for a home services company that gets referrals from real estate agents.</p>
+          <p>We’re using local listings to help reps figure out <strong>which agents to call today and why.</strong> We want each office to see who needs a follow-up and which conversations turn into jobs.</p>
+          <a class="read-story" href="#contact">Tell me how you get new business <span aria-hidden="true">↓</span></a>
         </div>
       </article>
     </div>
